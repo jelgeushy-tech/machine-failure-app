@@ -40,7 +40,7 @@ python -m streamlit run app.py
 3. Open http://localhost:8501 in your browser.
 
 ## Live app
-[PASTE YOUR STREAMLIT LINK HERE AFTER DEPLOYMENT]
+[https://machine-failure-app-fswwveq83nd5tkkguapptwr.streamlit.app/]
 
 ## Limitations
 - The data is synthetic, so results do not prove real-world performance.
